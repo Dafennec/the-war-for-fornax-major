@@ -1,0 +1,3 @@
+The War for Fornax Major (also known simply as Lyra) is a story that takes place in the Fornax Major System. The story is mostly focused on one of the planets, called [[Lyra (Pre-Invasion)|Lyra]], though it later covers all the planets in the system.
+
+The story mostly follows the history of Lyranity, though later, after the fall of Lyranity, it continues up until the emergence of the dominant power in Fornax Major.
